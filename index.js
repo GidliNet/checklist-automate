@@ -26,7 +26,6 @@ const main = async () => {
   let proxmox_detail
   let switchlogs
 
-  console.log(SPEEDTEST_API_KEY)
   const full_date_format = await date_formatter()
   console.log(`Initiating checklist for date ${new Date()}`)
   const component = await fs.readFileSync(COMPONENTS, "utf-8")
